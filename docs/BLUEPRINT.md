@@ -1,16 +1,16 @@
-# Blueprint Aplikasi Android: Muse Account Manager
+# Blueprint Aplikasi Android: Muse Multi
 
-> **Repository Target:** [`aryarifki/MAAM`](https://github.com/aryarifki/MAAM)  
+> **Repository Target:** [`fikhriari/MAAM`](https://github.com/fikhriari/MAAM)  
 > **Referensi Sumber:** [`ldjx7/multi-agent-account-manager`](https://github.com/ldjx7/multi-agent-account-manager/) (v0.5.1)  
 > **Bahasa Target:** Bahasa Indonesia  
-> **Platform Target:** Android 10+ (API 29+), distribusi APK + In-App Updater GitHub (`aryarifki/MAAM`)  
+> **Platform Target:** Android 10+ (API 29+), distribusi APK + In-App Updater GitHub (`fikhriari/MAAM`)  
 > **Stack Terpilih:** Tauri 2 Mobile (Frontend TypeScript/Vite + Backend Rust)
 
 ---
 
 ## 1. Visi & Ringkasan Produk
 
-**Muse Account Manager** adalah aplikasi Android untuk mengelola banyak akun asisten AI dalam satu tempat dengan **isolasi sesi penuh**, **perpindahan akun cepat**, **pemantauan kuota/limit real-time**, **jalur protokol native langsung (tanpa ketergantungan WebView penuh)**, **kolaborasi grup multi-AI**, serta **manajemen proxy per-akun** yang seluruh antarmukanya berbahasa Indonesia.
+**Muse Multi** adalah aplikasi Android untuk mengelola banyak akun asisten AI dalam satu tempat dengan **isolasi sesi penuh**, **perpindahan akun cepat**, **pemantauan kuota/limit real-time**, **jalur protokol native langsung (tanpa ketergantungan WebView penuh)**, **kolaborasi grup multi-AI**, serta **manajemen proxy per-akun** yang seluruh antarmukanya berbahasa Indonesia.
 
 ---
 
@@ -29,4 +29,4 @@
 2. **Grup Kolaborasi Multi-AI:** Mode Paralel, Tinjauan Beruntun (*Review*), dan Estafet A2A dengan *Shared Context* dan ekspor Markdown.
 3. **Proxy Per-Akun (Cara A — HTTP / SOCKS5 Upstream):** Isolasi proxy per akun langsung pada network client Rust, disertai panduan lengkap di `docs/PANDUAN_PROXY_ANDROID.md`.
 4. **Penyimpanan Internal & Sync Bundle Manual:** Data tersimpan privat di perangkat; ekspor/impor lintas perangkat via file `.maam` terenkripsi AES-256-GCM.
-5. **In-App Updater GitHub:** Mengambil informasi rilis dan APK dari `https://github.com/aryarifki/MAAM/releases`.
+5. **In-App Updater GitHub:** Mengambil informasi rilis dan APK dari `https://github.com/fikhriari/MAAM/releases`.

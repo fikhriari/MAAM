@@ -1,7 +1,7 @@
 {
-  "name": "muse-account-manager",
+  "name": "muse-multi",
   "private": true,
-  "version": "0.5.4",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",

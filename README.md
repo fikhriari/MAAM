@@ -1,12 +1,12 @@
-# Muse Account Manager (Android)
+# Muse Multi (Android) — v2.0.0
 
-**Muse Account Manager** adalah aplikasi Android (minimal **Android 10 / API 29**) untuk mengelola banyak akun asisten AI dalam satu tempat dengan **isolasi sesi penuh**, **perpindahan akun cepat**, **pemantauan kuota real-time**, **jalur protokol native**, **Grup Kolaborasi Multi-AI**, serta **pengaturan proxy per-akun** yang seluruh antarmukanya menggunakan **Bahasa Indonesia**.
+**Muse Multi** adalah aplikasi Android (minimal **Android 10 / API 29**) untuk mengelola banyak akun asisten AI dalam satu tempat dengan **isolasi sesi penuh**, **perpindahan akun cepat**, **pemantauan kuota real-time**, **jalur protokol native**, **Grup Kolaborasi Multi-AI**, serta **pengaturan proxy per-akun** yang seluruh antarmukanya menggunakan **Bahasa Indonesia**.
 
-> Proyek ini diadaptasi dari [`ldjx7/multi-agent-account-manager`](https://github.com/ldjx7/multi-agent-account-manager) (lisensi Apache-2.0) untuk target repositori [`aryarifki/MAAM`](https://github.com/aryarifki/MAAM).
+> **Muse Multi v2.0.0** adalah rebuild aplikasi Muse Multi di atas basis [`aryarifki/MAAM`](https://github.com/aryarifki/MAAM) v0.5.4 (oleh Rifky), yang diadaptasi dari [`ldjx7/multi-agent-account-manager`](https://github.com/ldjx7/multi-agent-account-manager) (lisensi Apache-2.0). Repositori ini: [`fikhriari/MAAM`](https://github.com/fikhriari/MAAM).
 
 ---
 
-## Fitur Utama (v1)
+## Fitur Utama (v2)
 
 - **Multi-Provider Penuh:**
   - **Muse · Meta:** Protokol native Noise/Protobuf (termasuk lampiran media), deteksi email, sinkronisasi kuota & kuota tambahan, serta pratinjau *Space*.
@@ -25,7 +25,7 @@
   - Semua data tersimpan privat di memori internal HP (tanpa memerlukan server eksternal).
   - Ekspor/impor manual antar perangkat (Desktop ↔ Android) memakai file `.maam` terenkripsi AES-256-GCM.
 - **In-App Updater GitHub:**
-  - Mengecek rilis terbaru langsung dari GitHub Releases [`aryarifki/MAAM`](https://github.com/aryarifki/MAAM/releases) dan mengunduh pembaruan APK.
+  - Mengecek rilis terbaru langsung dari GitHub Releases [`fikhriari/MAAM`](https://github.com/fikhriari/MAAM/releases) dan mengunduh pembaruan APK.
 - **Pemantau Update Repo Sumber Otomatis:**
   - Workflow [upstream-watch.yml](.github/workflows/upstream-watch.yml) mengecek rilis baru dari `ldjx7/multi-agent-account-manager` setiap hari (08:00 WIB) dan otomatis membuat **Issue** notifikasi di repositori ini jika ada versi baru.
 
@@ -42,7 +42,7 @@
 
 Karena kompilasi Android menggunakan Tauri 2 + Rust NDK + Android SDK, cara termudah menghasilkan APK **ARM64** (`arm64-v8a`) adalah melalui GitHub Actions di repositori ini:
 
-1. Buka tab **Actions** di repositori `aryarifki/MAAM`.
+1. Buka tab **Actions** di repositori `fikhriari/MAAM`.
 2. Pilih workflow **Build Android ARM64 APK** (`.github/workflows/release.yml`), lalu klik **Run workflow**.
 3. Pilih `android_variant`:
    - **`debug`** *(bawaan)* — untuk build APK uji coba tanpa perlu mengatur *keystore signing* terlebih dahulu.
@@ -62,4 +62,4 @@ npm run build
 
 ## Lisensi & Atribusi
 
-Proyek ini menggunakan lisensi **Apache License 2.0** (lihat [LICENSE](LICENSE)), mengadaptasi kode sumber dari [`ldjx7/multi-agent-account-manager`](https://github.com/ldjx7/multi-agent-account-manager).
+Proyek ini menggunakan lisensi **Apache License 2.0** (lihat [LICENSE](LICENSE)), mengadaptasi kode sumber dari [`ldjx7/multi-agent-account-manager`](https://github.com/ldjx7/multi-agent-account-manager) via [`aryarifki/MAAM`](https://github.com/aryarifki/MAAM) v0.5.4.

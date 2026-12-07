@@ -1,6 +1,6 @@
-# Panduan Lengkap Penggunaan Proxy di Android (Muse Account Manager)
+# Panduan Lengkap Penggunaan Proxy di Android (Muse Multi)
 
-Dokumen ini menjelaskan cara menggunakan fitur **Proxy Per-Akun (Cara A: HTTP / SOCKS5 Upstream)** pada **Muse Account Manager** di Android.
+Dokumen ini menjelaskan cara menggunakan fitur **Proxy Per-Akun (Cara A: HTTP / SOCKS5 Upstream)** pada **Muse Multi** di Android.
 
 ---
 
@@ -16,7 +16,7 @@ Dengan fitur **Proxy Per-Akun**, setiap akun bisa keluar melalui jalur IP yang b
 
 Aplikasi ini tidak menanam mesin VPN besar di dalam APK. Sebagai gantinya, Anda cukup:
 1. Menjalankan aplikasi VPN/Proxy yang sudah ada di HP (seperti **Clash for Android**, **NekoBox**, atau **v2rayNG**), **atau** menyiapkan alamat proxy server eksternal (`IP:Port`).
-2. Memasukkan alamat proxy lokal/eksternal tersebut ke masing-masing akun di **Muse Account Manager**.
+2. Memasukkan alamat proxy lokal/eksternal tersebut ke masing-masing akun di **Muse Multi**.
 
 ---
 
@@ -25,7 +25,7 @@ Aplikasi ini tidak menanam mesin VPN besar di dalam APK. Sebagai gantinya, Anda 
 ### A. Menggunakan Clash for Android / Clash Meta
 1. Buka **Clash for Android / Clash Meta** dan aktifkan koneksi (**Running**).
 2. Cek port lokal di menu **Settings → Network / Override** (umumnya Clash memakai port **`7890`** untuk HTTP & SOCKS5 campuran).
-3. Di **Muse Account Manager**, buka pengaturan akun yang ingin diberi proxy, lalu isi kolom **Proxy Khusus** dengan salah satu format berikut:
+3. Di **Muse Multi**, buka pengaturan akun yang ingin diberi proxy, lalu isi kolom **Proxy Khusus** dengan salah satu format berikut:
    - `http://127.0.0.1:7890`
    - `socks5://127.0.0.1:7890`
 
@@ -34,7 +34,7 @@ Aplikasi ini tidak menanam mesin VPN besar di dalam APK. Sebagai gantinya, Anda 
 ### B. Menggunakan NekoBox for Android
 1. Buka **NekoBox**, jalankan profil server Anda.
 2. Masuk ke **Settings (Pengaturan) → General / Inbound**, lihat nomor **SOCKS Port** (bawaan biasanya **`2080`**) dan **HTTP Port** (jika diaktifkan).
-3. Isi kolom **Proxy Khusus** di Muse Account Manager dengan:
+3. Isi kolom **Proxy Khusus** di Muse Multi dengan:
    - `socks5://127.0.0.1:2080`
 
 ### C. Menggunakan v2rayNG
@@ -42,7 +42,7 @@ Aplikasi ini tidak menanam mesin VPN besar di dalam APK. Sebagai gantinya, Anda 
 2. Buka **Settings (Pengaturan)** dan cek bagian port lokal:
    - **SOCKS5 Proxy Port**: bawaan biasanya **`10808`**
    - **HTTP Proxy Port**: bawaan biasanya **`10809`**
-3. Isi kolom **Proxy Khusus** di Muse Account Manager dengan:
+3. Isi kolom **Proxy Khusus** di Muse Multi dengan:
    - `socks5://127.0.0.1:10808` (disarankan), atau
    - `http://127.0.0.1:10809`
 
@@ -57,7 +57,7 @@ Jika Anda memiliki proxy server eksternal (dengan atau tanpa username/password):
 
 ---
 
-## 4. Langkah Memasang & Menguji Proxy di Muse Account Manager
+## 4. Langkah Memasang & Menguji Proxy di Muse Multi
 
 1. Buka tab **Akun**, lalu ketuk ikon **Pengaturan Akun** (atau tombol **Ubah**) pada akun yang diinginkan.
 2. Pada bagian **Rute Proxy**, pilih **Tanpa pool (proxy khusus atau jaringan sistem)**.
